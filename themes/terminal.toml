@@ -1,0 +1,17 @@
+# terminal: no colors of its own, follows your terminal's palette.
+[colors]
+background = "terminal"
+title = "green"
+artist = "terminal"
+dim = "bright-black"
+bar_done = "green"
+bar_left = "bright-black"
+cover_empty = "bright-black"
+border = "bright-black"
+border_focused = "green"
+
+[layout]
+border = "rounded"
+
+[bar]
+left = "┄"

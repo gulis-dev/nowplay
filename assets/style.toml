@@ -1,0 +1,51 @@
+# nowplay style
+# Save this file and nowplay picks up the change right away.
+#
+# `theme` sets every value below. Uncomment a line to override just that value.
+# `nowplay themes` lists the themes, `nowplay theme <name>` switches without
+# opening this file. Your own themes go in the `themes` folder next to this
+# file, as <name>.toml with the same sections as below.
+#
+# Colors: "#rrggbb", an ANSI name that follows your terminal palette
+# (black, red, green, yellow, blue, magenta, cyan, white, and bright-red,
+# bright-black, ...), or "terminal" for the terminal's own color.
+
+theme = "moss"
+
+# Which player to show:
+#   "auto"     Spotify when it runs, otherwise what Windows shows as playing
+#   "spotify"  only Spotify
+#   other text matches part of the app id: "chrome", "msedge", "foobar2000", ...
+source = "auto"
+
+[colors]
+# background     = "#17181b"    # "terminal" keeps the terminal background
+# title          = "#a6d492"
+# artist         = "#8a9578"
+# dim            = "#6a7562"    # text and bar when paused or idle
+# bar_done       = "#8ec07c"
+# bar_left       = "#2e332c"
+# cover_empty    = "#202226"    # square shown until the cover arrives
+# border         = "#3a403b"
+# border_focused = "#7fb35f"
+
+[layout]
+# mode    = "auto"              # auto, vertical (cover above text), horizontal (cover left)
+# border  = "plain"             # none, plain, rounded, double, thick
+# padding = [0, 1, 0, 1]        # top, right, bottom, left, in cells
+# gap     = 1                   # cells between cover and text
+
+[cover]
+# show       = true
+# max_pixels = 64               # cover width cap in pixels; lower = blockier
+# dim_paused = true             # grey the cover out on pause
+# grayscale  = false
+
+[bar]
+# done = "━"
+# left = "─"
+# time = "remaining"            # remaining, elapsed, both, none
+
+[symbols]
+# playing = "▶ "
+# paused  = "‖ "

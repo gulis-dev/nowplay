@@ -1,0 +1,34 @@
+# moss: the default. Dark grey with soft greens.
+source = "auto"
+
+[colors]
+background = "#17181b"
+title = "#a6d492"
+artist = "#8a9578"
+dim = "#6a7562"
+bar_done = "#8ec07c"
+bar_left = "#2e332c"
+cover_empty = "#202226"
+border = "#3a403b"
+border_focused = "#7fb35f"
+
+[layout]
+mode = "auto"
+border = "plain"
+padding = [0, 1, 0, 1]
+gap = 1
+
+[cover]
+show = true
+max_pixels = 64
+dim_paused = true
+grayscale = false
+
+[bar]
+done = "━"
+left = "─"
+time = "remaining"
+
+[symbols]
+playing = "▶ "
+paused = "‖ "

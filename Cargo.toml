@@ -1,0 +1,36 @@
+[package]
+name = "nowplay"
+version = "0.1.0"
+edition = "2024"
+description = "Spotify now playing in your Windows terminal: pixel album cover, title and progress bar. Works with any media player."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/gulis-dev/nowplay"
+keywords = ["spotify", "now-playing", "tui", "terminal", "windows"]
+categories = ["command-line-utilities", "multimedia"]
+
+[dependencies]
+ratatui = "0.30"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "bmp", "webp"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "1"
+unicode-width = "0.2"
+
+[dependencies.windows]
+version = "0.62"
+features = [
+    "Foundation",
+    "Foundation_Collections",
+    "Media_Control",
+    "Storage_Streams",
+    "Win32_Foundation",
+    "Win32_System_Console",
+    "Win32_System_Threading",
+]
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+codegen-units = 1

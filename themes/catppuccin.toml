@@ -1,0 +1,14 @@
+# catppuccin: pastel purple (catppuccin mocha).
+[colors]
+background = "#1e1e2e"
+title = "#cba6f7"
+artist = "#a6adc8"
+dim = "#6c7086"
+bar_done = "#f5c2e7"
+bar_left = "#313244"
+cover_empty = "#181825"
+border = "#45475a"
+border_focused = "#cba6f7"
+
+[layout]
+border = "rounded"

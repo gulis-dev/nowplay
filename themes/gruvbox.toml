@@ -1,0 +1,14 @@
+# gruvbox: warm retro palette (gruvbox dark).
+[colors]
+background = "#282828"
+title = "#fabd2f"
+artist = "#ebdbb2"
+dim = "#928374"
+bar_done = "#fe8019"
+bar_left = "#3c3836"
+cover_empty = "#32302f"
+border = "#504945"
+border_focused = "#fabd2f"
+
+[layout]
+border = "rounded"

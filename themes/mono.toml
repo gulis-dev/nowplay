@@ -1,0 +1,18 @@
+# mono: black and white, grey cover.
+[colors]
+background = "#101010"
+title = "#e8e8e8"
+artist = "#a0a0a0"
+dim = "#5c5c5c"
+bar_done = "#d0d0d0"
+bar_left = "#2a2a2a"
+cover_empty = "#1a1a1a"
+border = "#333333"
+border_focused = "#bbbbbb"
+
+[cover]
+grayscale = true
+
+[bar]
+done = "■"
+left = "·"

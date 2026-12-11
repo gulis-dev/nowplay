@@ -1,0 +1,18 @@
+# amber: old CRT monitor.
+[colors]
+background = "#120c02"
+title = "#ffb000"
+artist = "#c98a00"
+dim = "#6b4a10"
+bar_done = "#ffb000"
+bar_left = "#3a2a08"
+cover_empty = "#1f1505"
+border = "#3a2a08"
+border_focused = "#ffb000"
+
+[cover]
+max_pixels = 40
+
+[bar]
+done = "█"
+left = "░"
